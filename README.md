@@ -1,32 +1,62 @@
-<h1 align="center">Hi 👋, I'm Hien</h1>
+<h1 align="center">Hi 👋, I'm Hien Ho</h1>
+<h3 align="center">Laravel & WordPress Developer · AI Integration & Automation</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=nhiha60591&label=Profile%20views&color=0e75b6&style=flat" alt="nhiha60591" /> </p>
-
-<p>
-As an experienced back-end developer based in Vietnam, I bring over a decade of expertise in PHP, Node.js, and Vue.js to every project I undertake. My passion is creating scalable, robust web solutions tailored to client needs. If you’re looking for a reliable and highly skilled developer to bring your next project to life, feel free to contact me.
+<p align="center">
+  <a href="https://huuhienqt.dev"><img src="https://img.shields.io/badge/Website-huuhienqt.dev-0e75b6?style=flat&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://www.upwork.com/freelancers/huuhienqt"><img src="https://img.shields.io/badge/Hire%20me-Upwork-14a800?style=flat&logo=upwork&logoColor=white" alt="Upwork" /></a>
+  <a href="https://linkedin.com/in/ho-huu-hien-66901783"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <img src="https://komarev.com/ghpvc/?username=nhiha60591&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
-- 🔭 I’m currently working on [Boss Digital](https://bossdigital.tech)
+---
 
-- 👯 I’m looking to collaborate on **Software Engineer**
+### 🧑‍💻 About me
 
-- 👨‍💻 All of my projects are available at [https://huuhienqt.dev/portfolio/](https://huuhienqt.dev/portfolio/)
+I'm a back-end developer from Viet Nam with **10+ years** of experience building web applications, SaaS platforms and API integrations with **PHP, Laravel, WordPress, Node.js and Vue/React**.
 
-- 💬 Ask me about **PHP, Vue, React, Laravel, WordPress**
+Today I focus on adding **practical AI** to real products: chatbots that answer from your own data, LLM-powered features inside Laravel and WordPress apps, and automation that saves teams hours every week.
 
-- 📫 How to reach me **hien@huuhienqt.dev**
+- 🔭 Currently working on [**Boss Digital**](https://bossdigital.tech)
+- 🤖 Building AI features with **OpenAI & Claude APIs, RAG, vector search and AI agents**
+- 💼 Available for freelance work on [**Upwork**](https://www.upwork.com/freelancers/huuhienqt)
+- 📂 Portfolio: [huuhienqt.dev/portfolio](https://huuhienqt.dev/portfolio/)
+- 📫 Reach me: **hien@huuhienqt.dev**
 
-- 📄 Know about my experiences [https://huuhienqt.dev/](https://huuhienqt.dev/)
+---
 
-<h3 align="left">Connect with me:</h3>
+### 🛠️ What I build
+
+| AI & Automation | Web & SaaS |
+| --- | --- |
+| 🤖 LLM integration (OpenAI, Claude) in Laravel & WordPress | 🏗️ Multi-tenant SaaS platforms & admin dashboards |
+| 💬 AI chatbots & assistants over your docs/database (RAG) | 🔌 REST API integrations: Stripe, Google, CRMs |
+| 🧠 AI agents that call your APIs and run workflows | 🧩 Custom WordPress themes & plugins |
+| ⚙️ Workflow automation with n8n, Zapier & Laravel queues | 🚀 WordPress → Laravel migration, performance tuning |
+
+---
+
+### 🧰 Tech stack
+
+**Backend:** PHP · Laravel · Node.js · Express · GraphQL · REST
+**Frontend:** Vue · Nuxt · React · Next.js · TypeScript · Tailwind CSS
+**AI:** OpenAI API · Claude API · LangChain / Prism PHP · Embeddings · pgvector / Pinecone · Prompt engineering
+**Data & DevOps:** MySQL · PostgreSQL · MongoDB · Redis · Docker · Nginx · Linux · Google Cloud
+
 <p align="left">
-<a href="https://twitter.com/nhiha60591" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="nhiha60591" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/ho-huu-hien-66901783" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ho-huu-hien-66901783" height="30" width="40" /></a>
-<a href="https://fb.com/huuhienqt" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="huuhienqt" height="30" width="40" /></a>
-<a href="https://instagram.com/nhiha60591" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="nhiha60591" height="30" width="40" /></a>
+  <img src="https://skillicons.dev/icons?i=php,laravel,wordpress,nodejs,express,graphql,vue,nuxtjs,react,nextjs,ts,tailwind&perline=12" alt="Web stack" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,docker,nginx,linux,gcp,firebase,git,postman,figma&perline=12" alt="Data & DevOps" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://avatars.githubusercontent.com/u/1721772?s=200&v=4" alt="laravel" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://nuxtjs.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/nuxtjs/nuxtjs-icon.svg" alt="nuxtjs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> <a href="https://vuetifyjs.com/en/" target="_blank" rel="noreferrer"> <img src="https://bestofjs.org/logos/vuetify.svg" alt="vuetify" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=nhiha60591&show_icons=true&locale=en&layout=compact" alt="nhiha60591" /></p>
+### 📊 GitHub stats
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=nhiha60591&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=nhiha60591&layout=compact&hide_border=true" alt="Top languages" height="165" />
+</p>
+
+---
+
+<p align="center">💡 <b>Have an idea to make your product smarter with AI?</b> <a href="mailto:hien@huuhienqt.dev">Let's talk.</a></p>
