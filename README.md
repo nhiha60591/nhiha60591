@@ -20,7 +20,7 @@ Today I focus on adding **practical AI** to real products: chatbots that answer 
 - 🤖 Building AI features with **OpenAI & Claude APIs, RAG, vector search and AI agents**
 - 💼 Available for freelance work on [**Upwork**](https://www.upwork.com/freelancers/huuhienqt)
 - 📂 Portfolio: [huuhienqt.dev/portfolio](https://huuhienqt.dev/portfolio/)
-- 📫 Reach me: **hien@huuhienqt.dev**
+- 📫 Reach me: **huuhien@huuhienqt.dev**
 
 ---
 
